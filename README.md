@@ -5,6 +5,8 @@ This depository contains a growing number of professional quality C++ libraries 
 
 I attempt to make the code as small and easy to understand as possible. With meaningful comments and readable code, giving these libraries some advantages.
 
+Some of them are for obsolete devices, but it's a shame to throw away the old code. Maybe someone can use it. 
+
 **A few of the libraries are listed below. Go to 'Repositories' to see them all...** \
 https://github.com/mumanchu?tab=repositories
 
