@@ -7,7 +7,7 @@ I attempt to make the code as small and easy to understand as possible. With mea
 
 Some of them are for obsolete devices, but it's a shame to throw away the old code. Maybe someone can use it. 
 
-**A few of the libraries are listed below. Go to 'Repositories' to see them all...** \
+**A few of the libraries are pinned below. Go to 'Repositories' to see them all...** \
 https://github.com/mumanchu?tab=repositories
 
 **Many of these libraries are available via the Arduino IDE's Library Manager** \
