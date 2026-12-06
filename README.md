@@ -1,13 +1,15 @@
 # _mumanchu_
 Real name "Matt". _mumanchu_ comes from my original website name, https://muman.ch.
 
-This depository contains a growing number of professional quality C++ libraries based on the simple Arduino-style programming model.
+This depository contains a growing number of professional quality C++ libraries based on the simple Arduino-style programming model. Almost all microcontrollers now have Arduino support packages.
+
+For development, Microsoft Visual Studio 2026 Community Edition is used, with the Visual Micro extension, https://www.visualmicro.com. This combination provides excellent source code editing features, with full debugging if you have SWD, JTAG, ST-LINK, Atmel-ICE, etc.
 
 I attempt to make the code as small and easy to understand as possible. With meaningful comments and readable code, giving these libraries some advantages.
 
-Some of them are for obsolete devices, but it's a shame to throw away the old code. Maybe someone can use it. 
+Some of the libraries are for obsolete devices, but it's a shame to throw away the old code. Maybe someone can use it. 
 
-**A few of the libraries are pinned below. Go to 'Repositories' to see them all...** \
+**A few of the libraries are pinned below, but go to the 'Repositories' tab to see them all...** \
 https://github.com/mumanchu?tab=repositories
 
 **Many of these libraries are available via the Arduino IDE's Library Manager** \
