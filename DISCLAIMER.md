@@ -8,7 +8,7 @@ Links to third-party sites do not constitute sponsorship, endorsement or approva
 
 By using this software, you accept that you have accepted the terms of this Disclaimer. Even if you haven't read it.
 
-As with all modern software, the error messages have been carefully designed to insult your so-called "intelligence" ;-)
+As with all modern software, the error messages have been carefully designed to insult your intelligence ;-)
 
 _\* This software is subject to change without noticing._
 <br/>
