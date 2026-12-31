@@ -8,7 +8,7 @@ typedef unsigned int uint;		// 16 or 32 bits (code should work for both)
 typedef unsigned long ulong;	// always 32 bits
 typedef unsigned short ushort;	// always 16 bits
 
-const ushort modbusCrcTable[256] =
+static const ushort modbusCrcTable[256] =
 {
 	0x0000, 0xc0c1, 0xc181, 0x0140, 0xc301, 0x03c0, 0x0280, 0xc241,
 	0xc601, 0x06c0, 0x0780, 0xc741, 0x0500, 0xc5c1, 0xc481, 0x0440,
